@@ -1,0 +1,13 @@
+# prod (namespace todo-20233399-prod) — only differences from values.yaml
+environment: prod
+image:
+  repository: asia-northeast3-docker.pkg.dev/phyoaung-20233399/phyoaung-repo/todo-gemini-agent-final
+  tag: "221e6a305f3a88b41a190b97a52408a5b2c88c8d@sha256:3621f4ce2e9e7a31f366bf7616acd5598578c351368fc58e595fd1b03a0ede2f"
+service:
+  type: LoadBalancer
+resources:
+  requests:
+    cpu: 50m
+    memory: 128Mi
+  limits:
+    memory: 512Mi
