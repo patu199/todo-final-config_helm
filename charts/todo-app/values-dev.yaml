@@ -2,4 +2,4 @@
 environment: dev
 image:
   repository: asia-northeast3-docker.pkg.dev/phyoaung-20233399/phyoaung-repo/todo-gemini-agent-final
-  tag: "221e6a305f3a88b41a190b97a52408a5b2c88c8d@sha256:3621f4ce2e9e7a31f366bf7616acd5598578c351368fc58e595fd1b03a0ede2f"
+  tag: "9b0ee9641a2b3fefb71ae955e937d5c59744eadb@sha256:640ea58a186705816a1e66bfd2e02ee7ab570f6c78815debe4e3bcd217c28bf6"
